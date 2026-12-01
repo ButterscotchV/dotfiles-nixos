@@ -27,6 +27,7 @@
 
   environment.systemPackages = with pkgs; [
     bitwarden-desktop
+    pkgsLocal.insync-dolphin
     pkgsLocal.rebelle-thumbnailer
   ];
 
