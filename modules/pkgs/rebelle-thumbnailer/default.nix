@@ -4,6 +4,8 @@
   imagemagick,
 }:
 
+# See README.md for how to enable in the system
+# TODO Can this be enabled programatically in Dolphin by Nix?
 stdenvNoCC.mkDerivation {
   pname = "rebelle-thumbnailer";
   version = "1.0";
