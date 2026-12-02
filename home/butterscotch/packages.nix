@@ -3,6 +3,7 @@
   pkgsFast,
   pkgsErosanix,
   pkgsLocal,
+  pkgsStable,
   ...
 }:
 
@@ -32,7 +33,7 @@ in
     pwvucontrol
 
     # === Communication ===
-    discord
+    pkgsStable.discord
     fluffychat
     stoat-desktop
     telegram-desktop
