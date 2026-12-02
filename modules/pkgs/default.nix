@@ -28,10 +28,10 @@ in
     sourceVersion = {
       major = "8";
       minor = "4";
-      patch = "0";
+      patch = "1";
       suffix = "";
     };
-    hash = "sha256-ETMZXIdZFK0PAyFQDRVvskWzY+lyx5R9uqU/IgpVeNk=";
+    hash = "sha256-30urWdfzD2wiwc+FkPfcCLCNVntoAqbzy16xmXLNbVM=";
   };
 
   rebelle-thumbnailer = pkgs.callPackage ./rebelle-thumbnailer { };
