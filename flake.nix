@@ -76,7 +76,7 @@
                 sharedModules = [ plasma-manager.homeModules.plasma-manager ];
               };
             }
-            framework-16-7040-amd
+            lenovo-ideapad-s145-15api
           ];
         };
 
