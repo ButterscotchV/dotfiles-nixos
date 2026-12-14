@@ -94,7 +94,7 @@ in
     git-credential-manager
     git-lfs
     github-desktop
-    jetbrains.idea
+    intellij-idea
     jq # JSON processor
     nixd # Nix language server
     nixdoc
