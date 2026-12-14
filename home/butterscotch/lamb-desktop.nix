@@ -1,6 +1,5 @@
 {
   pkgs,
-  pkgsFast,
   ...
 }:
 
@@ -10,8 +9,7 @@
     wayvr
 
     # === VRChat ===
-    # https://github.com/NixOS/nixpkgs/issues/570938
-    pkgsFast.alcom
+    alcom
     unityhub
     vrcx
   ];
