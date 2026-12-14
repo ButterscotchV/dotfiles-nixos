@@ -64,7 +64,8 @@ in
     krita
     pkgsLocal.pinga
     pkgsLocal.pingo
-    pkgsLocal.rebelle7
+    pkgsLocal.rebelle7-wine
+    pkgsLocal.rebelle8-wine
     pkgsLocal.rebelle8
 
     # === CD ripping ===
