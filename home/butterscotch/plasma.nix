@@ -9,6 +9,7 @@ let
   wallpapers = [
     "${butterscotch-wallpapers-package}/1.png"
     "${butterscotch-wallpapers-package}/2.png"
+    "${butterscotch-wallpapers-package}/2.png"
   ];
 in
 {
