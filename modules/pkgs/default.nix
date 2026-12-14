@@ -27,11 +27,11 @@ in
     wine = pkgs.wineWow64Packages.staging;
     sourceVersion = {
       major = "8";
-      minor = "4";
-      patch = "1";
+      minor = "5";
+      patch = "0";
       suffix = "";
     };
-    hash = "sha256-30urWdfzD2wiwc+FkPfcCLCNVntoAqbzy16xmXLNbVM=";
+    hash = "sha256-9MWDaPQf+s9pdhkW0SNkOU/MXRgp6dPBjfb04cLXixU=";
   };
 
   rebelle-thumbnailer = pkgs.callPackage ./rebelle-thumbnailer { };

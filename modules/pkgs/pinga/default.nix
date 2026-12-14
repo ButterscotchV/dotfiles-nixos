@@ -15,7 +15,7 @@ libErosanix.mkWindowsAppNoCC rec {
 
   src = fetchzip {
     url = "https://css-ig.net/bin/pinga.zip";
-    sha256 = "sha256-IB3Xctk0+J2Ct3IdMBsd52wM2N7MhbgFPdxi5x/R9tE=";
+    sha256 = "sha256-MLGlhua9tFHWHFJTZBnMJH8WMEv+J8OPE05zn09OycE=";
   };
 
   # By default, when a Wine prefix is first created Wine will produce a warning prompt if Mono is not installed.

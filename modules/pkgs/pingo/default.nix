@@ -14,7 +14,7 @@ stdenvNoCC.mkDerivation rec {
 
   src = fetchzip {
     url = "https://css-ig.net/bin/pingo.zip";
-    sha256 = "sha256-wRgX7F8mIl+j/Rsq+8crdrEqiNEJorxUb6BEMG8VIJE=";
+    sha256 = "sha256-eBeO5xEK0wDqvRUwE2TM27u9z7DPsxlkYiDz+6WRiN4=";
   };
 
   nativeBuildInputs = [
